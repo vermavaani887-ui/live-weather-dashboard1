@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>☀️ Weatherly</h1>
+            <p>Your daily weather companion</p>
+        </header>
+
+        <div class="search-box">
+            <input type="text" id="cityInput"
+                placeholder="Enter city name...">
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <p id="message"></p>
+
+        <div id="weatherContent" class="hidden">
+
+            <div class="current-weather">
+                <div>
+                    <p id="cityName"></p>
+                    <p id="date"></p>
+                    <h2 id="temperature"></h2>
+                    <p id="description"></p>
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">🌤️</div>
+            </div>
+
+            <div class="details">
+                <div class="detail-card">
+                    <span>💧</span>
+                    <h3 id="humidity">--</h3>
+                    <p>Humidity</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌬️</span>
+                    <h3 id="wind">--</h3>
+                    <p>Wind Speed</p>
+                </div>
+
+                <div class="detail-card">
+                    <span>🌡️</span>
+                    <h3 id="feels">--</h3>
+                    <p>Feels Like</p>
+                </div>
+            </div>
+
+            <h2 class="forecast-heading">5-Day Forecast</h2>
+            <div id="forecast" class="forecast"></div>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ using HTML, CSS & JavaScript</p>
+            <p>Weather data powered by Open-Meteo</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
